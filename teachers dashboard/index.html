@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>حساب المعلم</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f3f5f4]">
+
+<div class="flex min-h-screen">
+
+  <!-- Main -->
+  <main class="flex-1 px-12 py-8">
+
+    <!-- Header -->
+    <div class="flex justify-between items-start mb-8">
+
+      <!-- Icons -->
+      <div class="flex gap-4 text-gray-500">
+        <i class="fa-solid fa-bell cursor-pointer  hover:text-black"></i>
+        <i class="fa-solid fa-gear cursor-pointer  hover:text-black"></i>
+        <i class="fa-solid fa-circle-question cursor-pointer  hover:text-black"></i>
+      </div>
+
+      <!-- Title -->
+      <div class="text-right">
+        <h1 class="text-[22px] text-gray-800">
+          حساب المعلم الشخصي - البيانات الشخصية
+        </h1>
+        <p class="text-sm text-gray-400 mt-1">teacher id: #88219</p>
+      </div>
+
+    </div>
+
+    <!-- Content -->
+    <div class="grid grid-cols-3 gap-6">
+
+      <!-- Right (Form) -->
+      <div class="col-span-2 bg-white rounded-xl p-6 shadow-sm space-y-6 text-right">
+
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="text-sm text-gray-500">رقم الهاتف:</label>
+            <div class="bg-gray-100 p-3 rounded-lg mt-1">+20 123 456 7890</div>
+          </div>
+
+          <div>
+            <label class="text-sm text-gray-500">الاسم:</label>
+            <div class="bg-gray-100 p-3 rounded-lg mt-1">محمد الشافعي</div>
+          </div>
+
+
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+
+          <div>
+            <label class="text-sm text-gray-500">الرقم القومي:</label>
+            <div class="bg-gray-100 p-3 rounded-lg mt-1 text-gray-400">
+              ادخل رقم الهوية
+            </div>
+          </div>
+
+          <div>
+            <label class="text-sm text-gray-500">البريد الإلكتروني:</label>
+            <div class="bg-gray-100 p-3 rounded-lg mt-1">
+              m.shafie@example.com
+            </div>
+          </div>
+
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+
+          <div>
+            <label class="text-sm text-gray-500">سنوات الخبرة:</label>
+            <div class="bg-gray-100 p-3 rounded-lg mt-1">8 سنوات</div>
+          </div>
+
+          <div>
+            <label class="text-sm text-gray-500">التخصص:</label>
+            <div class="bg-gray-100 p-3 rounded-lg mt-1">تحفيظ</div>
+          </div>
+
+        </div>
+
+        <div>
+          <label class="text-sm text-gray-500">المؤهل العلمي:</label>
+          <div class="bg-gray-100 p-3 rounded-lg mt-1">
+            ليسانس أصول دين - جامعة الأزهر
+          </div>
+        </div>
+
+        <div class="flex gap-3 pt-2 justify-end">
+          <button class="px-6 py-2 bg-gray-200 rounded-lg">
+            إلغاء
+          </button>
+
+          <button class="px-6 py-2 bg-green-700 text-white rounded-lg shadow">
+            حفظ البيانات
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Left Cards -->
+      <div class="space-y-6 text-center">
+
+        <!-- Profile -->
+        <div class="bg-white rounded-xl p-6 shadow-sm relative">
+
+          <div class="w-24 h-24 bg-gray-200 rounded-lg mx-auto mb-3"></div>
+
+          <div class="absolute top-[90px] left-[210px] -translate-x-1/2 bg-green-700 text-white p-1 rounded-[5px]">
+            <i class="fa-regular fa-camera"></i>
+          </div>
+
+          <p class="mt-2">أ. محمد الشافعي</p>
+          <p class="text-green-600 text-sm mt-1">تحفيظ وقراءات</p>
+
+        </div>
+
+        <!-- Upload -->
+        <div class="text-right bg-white rounded-xl p-6 shadow-sm border-2  ">
+        <p class="mb-8 ">CV\السيرة الذاتية</p>
+        <div class="bg-gray-100 rounded-xl p-6 shadow-sm border-2 border-dashed border-gray-300">
+          <div class=" p-3 rounded-[5px] w-fit mx-auto mb-3">
+          <i class="fa-solid fa-file-arrow-up fa-2xl" style="color: rgb(15, 181, 84);"></i>
+          </div>
+
+          <p class="text-sm text-center">رفع الملف pdf</p>
+          <p class="text-xs text-gray-400 mt-3 text-center">5MB أقصى حجم</p>
+
+        </div>
+
+      </div>
+
+    </div>
+    <!-- Bottom -->
+<div class="grid grid-cols-3 gap-6 mt-10 text-right">
+
+  <!-- Card 1 -->
+  <div class="bg-white p-6 rounded-2xl shadow-sm">
+
+    <div class="mb-4 text-[#1F6F5B] text-xl">
+      <i class="fa-solid fa-circle-question"></i>
+    </div>
+
+    <p class="font-semibold text-[15px] mb-2">
+      الدعم الفني
+    </p>
+
+    <p class="text-sm text-gray-500 leading-6">
+      تواصل مع الدعم الفني عند وجود مشكلة
+    </p>
+
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-white p-6 rounded-2xl shadow-sm">
+
+    <div class="mb-4 text-[#1F6F5B] text-xl">
+      <i class="fa-solid fa-arrows-rotate"></i>
+    </div>
+
+    <p class="font-semibold text-[15px] mb-2">
+      تحديث الملف
+    </p>
+
+    <p class="text-sm text-gray-500 leading-6">
+      آخر تحديث منذ 3 أيام
+    </p>
+
+  </div>
+
+  <!-- Card 3 -->
+  <div class="bg-[#EEF4F2] p-6 rounded-2xl shadow-sm">
+
+    <div class="mb-4 text-[#1F6F5B] text-xl">
+      <i class="fa-solid fa-user-shield"></i>
+    </div>
+
+    <p class="font-semibold text-[15px] mb-2">
+      أمن البيانات
+    </p>
+
+    <p class="text-sm text-gray-600 leading-6">
+      بياناتك محمية وفق أعلى معايير الأمان
+    </p>
+
+  </div>
+
+</div>
+
+  </main>
+
+  <!-- Sidebar -->
+  <aside class="w-[270px] bg-white border-l px-6 py-6 flex flex-col justify-between">
+
+    <div>
+
+      <!-- Logo -->
+      <div class="flex items-center  justify-end ">
+        <span class="text-green-700 text-lg">مشكاة</span>
+      </div>
+      <div class="flex items-center mb-10 justify-end ">
+        <span class="text-gray-600 text-xs">حساب المعلم</span>
+      </div>
+      
+
+      <!-- Profile -->
+      <div class="flex items-center justify-end gap-3 mb-10 text-right">
+         <div>
+          <p class="font-bold">محمد الشافعي</p>
+          <p class="text-xs text-gray-400">#88219</p>
+        </div>
+        <div class="w-10 h-10 bg-gray-200 rounded-full"></div>
+      </div>
+      <!-- Menu -->
+      <nav class="space-y-5 text-right">
+
+         <div>
+          <a href="index.html" class=" text-green-700 bg-green-50 px-3 py-2 rounded-lg cursor-pointer">
+           الفورم
+           <i class="fa-solid fa-shapes"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="sessions.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الحلقات
+           <i class="fa-solid fa-users"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="students.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الطلاب
+           <i class="fa-solid fa-user"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="evaluation.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقييم والمتابعة
+           <i class="fa-solid fa-chart-simple"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="reports.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقارير
+           <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="library.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           المكتبة القرآنية
+           <i class="fa-solid fa-book-open"></i>
+          </a>
+        </div>
+
+      </nav>
+
+    </div>
+
+    <!-- Logout -->
+    <div class="flex items-center justify-end gap-2 text-gray-500 cursor-pointer hover:text-red-500 transition">
+     <span>تسجيل خروج</span>
+     <i class="fa-solid fa-right-from-bracket"></i>
+    </div>
+
+  </aside>
+
+</div>
+
+</body>
+</html>

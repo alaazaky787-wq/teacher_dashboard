@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>التقييم والمتابعة</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body { font-family: 'Cairo', sans-serif; }
+  </style>
+</head>
+
+<body class="bg-[#f3f5f4]">
+
+<div class="flex min-h-screen">
+
+  <!-- Content -->
+  <main class="flex-1 p-8 space-y-6">
+
+    <h1 class="text-2xl font-bold text-right">تقييم مستوى الطالب</h1>
+
+    <!-- Alert -->
+    <div class="bg-red-100 text-red-600 p-4 rounded-xl text-right">
+      التقييم لن يظهر تقارير
+      <i class="fa-solid fa-circle-exclamation"></i>
+    </div>
+
+    <div class="flex gap-6">
+
+      <!-- Student Card -->
+      <div class="bg-white p-6 rounded-xl w-[260px] text-center space-y-4">
+
+        <div class="w-20 h-20 bg-green-100 rounded-xl mx-auto flex items-center justify-center">
+          <i class="fa-solid fa-user text-green-700 text-2xl"></i>
+        </div>
+
+        <h2 class="font-bold">أحمد محمد علي</h2>
+        <p class="text-sm text-gray-500">طالب متفوق - المستوى الثاني</p>
+
+        <div class="bg-gray-100 p-3 rounded-lg flex justify-between text-sm">
+          <span class="font-bold text-green-600">24 حلقة</span>
+          <span>عدد الحصص</span>
+        </div>
+
+        <div class="bg-gray-100 p-3 rounded-lg flex justify-between text-sm">
+          <span class="font-bold text-green-600">صفحتين/يوم</span>
+          <span>معدل الحفظ</span>
+        </div>
+
+      </div>
+
+      <!-- Form -->
+      <div class="flex-1 bg-white p-6 rounded-xl space-y-6">
+
+        <h2 class="font-bold text-green-700 flex items-center gap-2">
+          <i class="fa-solid fa-book"></i>
+          تسجيل مستوى الحفظ
+        </h2>
+
+        <div class="grid grid-cols-2 gap-4">
+          <input placeholder="أحمد محمد علي" class="bg-gray-200 p-3 rounded-lg"/>
+          <input placeholder="مثال: حفظ جزء عم" class="bg-gray-200 p-3 rounded-lg"/>
+        </div>
+
+        <!-- Rating -->
+        <div class="space-y-3">
+          <p class="text-sm text-gray-500">مستوى الأداء اليومي</p>
+
+          <div class="flex gap-4">
+
+            <div class="flex-1 bg-gray-200 p-4 rounded-xl text-center">
+              <i class="fa-solid fa-face-frown"></i>
+              <button>مقبول</button>
+            </div>
+
+            <div class="flex-1 bg-gray-200 p-4 rounded-xl text-center">
+              <i class="fa-solid fa-face-smile"></i>
+              <button>جيد جدًا</button>
+            </div>
+
+            <div class="flex-1 bg-green-300 p-4 rounded-xl text-center">
+              <i class="fa-solid fa-face-laugh"></i>
+              <button>ممتاز</button>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Notes -->
+        <div>
+          <h3 class="font-bold mb-2 text-right gap-2 text-green-800">
+            ملاحظات على الأداء
+            <i class="fa-solid fa-pen fa-xs"></i>
+          </h3>
+
+          <textarea class="w-full h-32 bg-gray-200 rounded-xl p-3" placeholder=".....اكتب تفاصيل الاداء ،ونقاط القوة،ومواضع التحسين"></textarea>
+        </div>
+
+        <button class="bg-green-800 text-white px-9 py-3 rounded-xl">
+          <i class="fa-solid fa-paper-plane"></i>
+          حفظ التقييم
+        </button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Sidebar -->
+    <aside class="w-[270px] bg-white border-l px-6 py-6 flex flex-col justify-between">
+
+    <div>
+
+      <!-- Logo -->
+      <div class="flex items-center  justify-end ">
+        <span class="text-green-700 text-lg">مشكاة</span>
+      </div>
+      <div class="flex items-center mb-10 justify-end ">
+        <span class="text-gray-600 text-xs">حساب المعلم</span>
+      </div>
+
+      <!-- Menu -->
+      <nav class="space-y-5 text-right">
+
+         <div>
+          <a href="index.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الفورم
+           <i class="fa-solid fa-shapes"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="sessions.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الحلقات
+           <i class="fa-solid fa-users"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="students.html"  class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الطلاب
+           <i class="fa-solid fa-user"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="evaluation.html"  class=" text-green-700 bg-green-50 px-3 py-2 rounded-lg cursor-pointer">
+           التقييم والمتابعة
+           <i class="fa-solid fa-chart-simple"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="reports.html"  class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقارير
+           <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="library.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           المكتبة القرآنية
+           <i class="fa-solid fa-book-open"></i>
+          </a>
+        </div>
+
+      </nav>
+
+    </div>
+
+    <!-- Logout -->
+    <div class="flex items-center justify-end gap-2 text-gray-500 cursor-pointer hover:text-red-500 transition">
+     <span>تسجيل خروج</span>
+     <i class="fa-solid fa-right-from-bracket"></i>
+    </div>
+
+  </aside>
+
+</div>
+
+</body>
+</html>

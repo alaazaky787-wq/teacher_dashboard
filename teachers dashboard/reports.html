@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>التقارير</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f3f5f4]">
+
+<div class="flex min-h-screen">
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 px-12 py-8">
+
+    <div class="space-y-6">
+
+      <!-- Title -->
+      <div class="text-right">
+        <h1 class="text-2xl font-bold ">عرض نتائج التقارير والمتابعة</h1>
+        <span class="text-red-500 text-sm mt-1">التقارير دي بتوصل كل ولي أمر</span>
+        <i class="fa-solid fa-circle-exclamation fa-flip-vertical" style="color: rgb(189, 8, 8);"></i>
+      </div>
+
+      <!-- Top Section -->
+      <div class="flex flex-row-reverse gap-6">
+
+        <!-- Chart -->
+        <div class="bg-white rounded-xl p-6 flex-1">
+          <div class="flex justify-between flex-row-reverse items-center mb-4">
+            <h2 class="font-bold">تطور المستوى بمرور الوقت</h2>
+
+            <div class="flex items-center gap-2 text-sm text-gray-500">
+                <span>المراجعة</span>
+                <span class="w-2 h-2 bg-green-600 rounded-full"></span>
+                <span>الحفظ</span>
+                <span class="w-2 h-2 bg-green-700 rounded-full"></span>
+            </div>
+          </div>
+
+          <div class="h-[200px] flex items-end justify-between text-xs text-gray-400">
+            <span>أكتوبر</span>
+            <span>نوفمبر</span>
+            <span>ديسمبر</span>
+            <span>يناير</span>
+          </div>
+        </div>
+
+        <!-- Side Cards -->
+<div class="w-[260px] space-y-4">
+
+  <!-- Card 1 -->
+  <div class="bg-green-800 text-white rounded-2xl p-5 relative">
+      
+      <!-- Label -->
+      <span class="bg-green-700 text-xs px-3 py-1 rounded-md absolute top-4 right-4">
+        أداء العام
+      </span>
+      
+      <!-- Icon -->
+      <div class="absolute top-4 left-4 text-green-200 text-xl">
+          <i class="fa-regular fa-circle-check"></i>
+        </div>
+        
+        <!-- Content -->
+    <div class="mt-10 text-right">
+      <p class="text-sm text-green-200">نسبة الانضباط</p>
+      <p class="text-4xl font-black mt-1">94%</p>
+    </div>
+
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-gray-200 rounded-2xl p-4 text-right">
+
+    <p class="text-sm text-gray-500 mb-3">أحدث الملاحظات المرسلة</p>
+
+    <div class="bg-white rounded-xl p-4 text-sm text-gray-700 leading-relaxed">
+      <i>
+        "تحسن ملحوظ في مخارج الحروف والالتزام بأحكام التجويد الأساسية خلال الأسبوع الماضي"
+      </i>
+    </div>
+
+  </div>
+
+</div>
+
+      </div>
+
+      <!-- Reports -->
+      <div class="bg-white rounded-xl p-6 space-y-4">
+
+        <div class="flex flex-row-reverse justify-between items-center">
+          <h2 class="font-bold ">تقارير كل طالب</h2>
+
+          <button class="bg-gray-100 px-4 py-2 rounded-lg text-sm">
+            تصفية حسب الحلقة
+          </button>
+        </div>
+
+        <!-- Row 1-->
+        <div class="flex flex-row-reverse justify-between items-center bg-gray-50 p-4 rounded-xl">
+          <div class="flex items-center gap-3 w-[250px]">
+              <div>
+                  <p class="font-bold">أحمد محمد علي</p>
+                  <p class="text-xs text-gray-500">حلقةالصديق  .الجزء 26  </p>
+                </div>
+                <img src="" class="w-10 h-10 rounded-[100px]" />
+          </div>
+
+          <div class="text-center w-[120px]">
+            <p class="text-xs text-gray-400">آخر تقييم</p>
+            <p class="font-bold">ممتاز</p>
+          </div>
+
+          <div class="text-center w-[120px]">
+            <p class="text-xs text-gray-400">المحفوظات</p>
+            <p class="font-bold"> 14 صفحة </p>
+          </div>
+
+          <div class="w-[150px] flex justify-end">
+            <button class="bg-green-800 text-white px-4 py-2 rounded-lg text-sm">
+              عرض التقرير   <i class="fa-solid fa-eye fa-xs"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Row 2-->
+        <div class="flex flex-row-reverse justify-between items-center bg-gray-50 p-4 rounded-xl">
+          <div class="flex items-center gap-3 w-[250px]">
+              <div>
+                  <p class="font-bold">ياسين إبراهيم  </p>
+                  <p class="text-xs text-gray-500">حلقةالفاروق  .الجزء 15  </p>
+                </div>
+                <img src="" class="w-10 h-10 rounded-[100px]" />
+          </div>
+
+          <div class="text-center w-[120px]">
+            <p class="text-xs text-gray-400">آخر تقييم</p>
+            <p class="font-bold">جيد جداً</p>
+          </div>
+
+          <div class="text-center w-[120px]">
+            <p class="text-xs text-gray-400">المحفوظات</p>
+            <p class="font-bold ">  8 صفحات</p>
+          </div>
+
+          <div class="w-[150px] flex justify-end">
+            <button class="bg-green-800 text-white px-4 py-2 rounded-lg text-sm">
+              عرض التقرير   <i class="fa-solid fa-eye fa-xs"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Row 3-->
+        <div class="flex flex-row-reverse justify-between items-center bg-gray-50 p-4 rounded-xl">
+          <div class="flex items-center gap-3 w-[250px]">
+              <div>
+                  <p class="font-bold">سارة محمود كمال</p>
+                  <p class="text-xs text-gray-500">حلقة الزهراء  .الجزء 30  </p>
+                </div>
+                <img src="" class="w-10 h-10 rounded-[100px]" />
+          </div>
+
+          <div class="text-center w-[120px]">
+            <p class="text-xs text-gray-400">آخر تقييم</p>
+            <p class="font-bold">ممتاز</p>
+          </div>
+
+          <div class="text-center w-[120px]">
+            <p class="text-xs text-gray-400">المحفوظات</p>
+            <p class="font-bold"> صفحة 22</p>
+          </div>
+
+          <div class="w-[150px] flex justify-end">
+            <button class="bg-green-800 text-white px-4 py-2 rounded-lg text-sm">
+              عرض التقرير   <i class="fa-solid fa-eye fa-xs"></i>
+            </button>
+          </div>
+        </div>
+
+        
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- SIDEBAR (يمين) -->
+  <aside class="w-[270px] bg-white border-l px-6 py-6 flex flex-col justify-between">
+
+    <div>
+
+      <div class="flex items-center justify-end">
+        <span class="text-green-700 text-lg">مشكاة</span>
+      </div>
+
+      <div class="flex items-center mb-10 justify-end">
+        <span class="text-gray-600 text-xs">حساب المعلم</span>
+      </div>
+
+      <nav class="space-y-5 text-right">
+
+        <div>
+          <a href="index.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg transition">
+            الفورم <i class="fa-solid fa-shapes"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="sessions.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg transition">
+            الحلقات <i class="fa-solid fa-users"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="students.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg transition">
+            الطلاب <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="evaluation.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg transition">
+            التقييم والمتابعة <i class="fa-solid fa-chart-simple"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="reports.html" class="text-green-700 bg-green-50 px-3 py-2 rounded-lg">
+            التقارير <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="library.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg transition">
+            المكتبة القرآنية <i class="fa-solid fa-book-open"></i>
+          </a>
+        </div>
+
+      </nav>
+
+    </div>
+
+    <div class="flex items-center justify-end gap-2 text-gray-500 hover:text-red-500 cursor-pointer">
+      <span>تسجيل خروج</span>
+      <i class="fa-solid fa-right-from-bracket"></i>
+    </div>
+
+  </aside>
+
+</div>
+
+</body>
+</html>

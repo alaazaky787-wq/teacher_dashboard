@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>المكتبة القرآنية</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f3f5f4]">
+
+<div class="flex min-h-screen">
+
+  <!-- MAIN -->
+  <main class="flex-1 p-8 space-y-6">
+
+    <!-- Header -->
+    <div class="text-right">
+      <h1 class="text-2xl font-bold">مصادر مساعدة للتعلم</h1>
+      <p class="text-gray-500 text-sm mt-1">
+       .مكتبة شاملة للمواد التعليمية والمراجع الأكاديمية لكل مسار تعليمي
+      </p>
+    </div>
+
+    <div class="flex gap-6">
+
+      <!-- LEFT FILTER -->
+      <div class="w-[260px] space-y-4">
+
+        <!-- Title -->
+        <div class=" text-right text-sm text-gray-600">
+          <span class="font-bold"style="color: rgb(4, 160, 69);">مراجع حسب المسار</span>
+          <i class="fa-solid fa-bookmark" style="color: rgb(4, 160, 69);"></i>
+        </div>
+        
+        <!-- Item -->
+        <div class="bg-white p-4 rounded-xl flex justify-between items-center cursor-pointer">
+          <span>مسار البراعم</span>
+          <div class="w-8 h-8 bg-green-100 flex items-center justify-center rounded-lg">
+            <i class="fa-solid fa-book text-green-700"></i>
+          </div>
+        </div>
+        
+        <div class="bg-white p-4 rounded-xl flex justify-between items-center cursor-pointer">
+          <span>المسار المتقدم</span>
+          <div class="w-8 h-8 bg-gray-100 flex items-center justify-center rounded-lg">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+        </div>
+        
+        <div class="bg-white p-4 rounded-xl flex justify-between items-center cursor-pointer">
+          <span>مسار القراءات</span>
+          <div class="w-8 h-8 bg-red-100 flex items-center justify-center rounded-lg">
+            <i class="fa-solid fa-users text-red-600"></i>
+          </div>
+        </div>
+        
+        <!-- Help Box -->
+        <div class="bg-green-800 text-white rounded-2xl p-5 relative overflow-hidden">
+          
+          <p class="font-bold mb-2">تحتاج لمساعدة إضافية؟</p>
+          <p class="text-sm text-green-100 mb-3">
+            تواصل معنا للحصول على دعم أكاديمي
+          </p>
+          
+          <button class="bg-white text-green-800 px-4 py-1 rounded-lg text-sm">
+            تواصل الآن
+          </button>
+          
+        </div>
+        
+      </div>
+      
+      <!-- CONTENT -->
+      <div class="flex-1 space-y-6">
+        
+<!-- Section Title -->
+<div class="flex items-center justify-between">
+
+  <!-- LEFT -->
+  <span class="text-gray-500 text-sm">عرض الكل</span>
+
+  <!-- RIGHT -->
+  <div class="flex items-center gap-2">
+    <h2 class="font-bold text-green-700">مواد تعليمية</h2>
+    <i class="fa-solid fa-video text-green-700"></i>
+  </div>
+
+</div>
+
+       <!-- Cards -->
+<div class="grid grid-cols-2 gap-6">
+
+  <!-- Card 1 -->
+  <div class="bg-white rounded-xl overflow-hidden">
+
+    <div class="h-40 bg-gradient-to-r from-green-900 to-green-700 relative">
+      <span class="absolute bottom-3 left-3 bg-green-600 text-white text-xs px-2 py-1 rounded">
+        PDF دليل
+      </span>
+    </div>
+
+    <div class="p-4 space-y-3">
+
+      <h3 class="font-bold">تقنيات الحفظ السريع</h3>
+
+      <p class="text-sm text-gray-500">
+        أهم الاستراتيجيات النفسية والعملية لتعزيز الذاكرة البصرية والسمعية في حفظ القرآن.
+      </p>
+
+      <!-- ICONS FIX -->
+      <div class="flex items-center justify-between text-xs text-gray-400 pt-2">
+
+        <div class="flex items-center gap-1">
+          <span>450 تحميل</span>
+          <i class="fa-solid fa-download"></i>
+        </div>
+
+        <div class="flex items-center gap-1">
+          <span>2.4 MB</span>
+          <i class="fa-solid fa-file"></i>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- Card 2 -->
+  <div class="bg-white rounded-xl overflow-hidden">
+
+    <div class="h-40 bg-gradient-to-r from-green-900 to-green-700 relative">
+      <span class="absolute bottom-3 left-3 bg-green-600 text-white text-xs px-2 py-1 rounded">
+        فيديو
+      </span>
+    </div>
+
+    <div class="p-4 space-y-3">
+
+      <h3 class="font-bold">مقدمة في أحكام التجويد</h3>
+
+      <p class="text-sm text-gray-500">
+        شرح مفصل للمخارج والصفات بأسلوب عصري ميسر لطلاب المرحلة الأساسية.
+      </p>
+
+      <!-- ICONS FIX -->
+      <div class="flex items-center justify-between text-xs text-gray-400 pt-2">
+
+        <div class="flex items-center gap-1">
+          <span>1.2k مشاهدة</span>
+          <i class="fa-solid fa-eye"></i>
+        </div>
+
+        <div class="flex items-center gap-1">
+          <span>15 دقيقة</span>
+          <i class="fa-solid fa-clock"></i>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer Tags -->
+<div class="border-t mt- pt-20">
+
+  <div class="flex justify-end mb-4">
+    <span class="text-gray-400 text-sm">تصنيفات سريعة</span>
+  </div>
+
+  <div class="flex gap-2 flex-wrap justify-end">
+
+    <span class="bg-white px-4 py-2 rounded-xl text-sm">أنشطة صفية</span>
+    <span class="bg-white px-4 py-2 rounded-xl text-sm">مسابقات</span>
+    <span class="bg-white px-4 py-2 rounded-xl text-sm">تفسير مبسط</span>
+    <span class="bg-white px-4 py-2 rounded-xl text-sm">إعجاز القرآن</span>
+    <span class="bg-white px-4 py-2 rounded-xl text-sm">قصص الأنبياء</span>
+
+  </div>
+
+</div>
+</main>
+
+  <!-- SIDEBAR -->
+  <aside class="w-[270px] bg-white border-l px-6 py-6 flex flex-col justify-between">
+
+    <div>
+
+      <!-- Logo -->
+      <div class="flex items-center  justify-end ">
+        <span class="text-green-700 text-lg">مشكاة</span>
+      </div>
+      <div class="flex items-center mb-10 justify-end ">
+        <span class="text-gray-600 text-xs">حساب المعلم</span>
+      </div>
+
+      <!-- Menu -->
+      <nav class="space-y-5 text-right">
+
+         <div>
+          <a href="index.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الفورم
+           <i class="fa-solid fa-shapes"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="sessions.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الحلقات
+           <i class="fa-solid fa-users"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="students.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الطلاب
+           <i class="fa-solid fa-user"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="evaluation.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقييم والمتابعة
+           <i class="fa-solid fa-chart-simple"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="reports.html"  class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقارير
+           <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="library.html" class=" text-green-700 bg-green-50 px-3 py-2 rounded-lg cursor-pointer">
+           المكتبة القرآنية
+           <i class="fa-solid fa-book-open"></i>
+          </a>
+        </div>
+
+      </nav>
+
+    </div>
+
+    <!-- Logout -->
+    <div class="flex items-center justify-end gap-2 text-gray-500 cursor-pointer hover:text-red-500 transition">
+     <span>تسجيل خروج</span>
+     <i class="fa-solid fa-right-from-bracket"></i>
+    </div>
+
+  </aside>
+
+</div>
+
+</body>
+</html>

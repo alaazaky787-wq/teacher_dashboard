@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>إدارة الطلاب</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f3f5f4]">
+
+<div class="flex min-h-screen">
+
+  <!-- Main -->
+  <main class="flex-1 px-12 py-8">
+
+    <!-- Header -->
+    <div class="text-right mb-10">
+      <h1 class="text-2xl text-gray-800">إدارة الطلاب</h1>
+      <p class="text-sm text-gray-400 mt-1">معرفة الطلاب المسجلين مع المعلم</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-3 gap-6 mb-8">
+      <!-- card-1 -->
+      <div class="bg-white p-5 rounded-xl flex justify-between items-center">
+        <div class="text-right">
+          <p class="text-gray-400 text-sm">نسبة الحضور</p>
+          <p class="text-xl text-green-700">94%</p>
+        </div>
+        <i class="fa-solid fa-check text-green-700"></i>
+      </div>
+       <!-- card-2-->
+       <div class="bg-white p-5 rounded-xl flex justify-between items-center">
+         <div class="text-right">
+           <p class="text-gray-400 text-sm">المسارات النشطة</p>
+           <p class="text-xl text-green-700">3</p>
+         </div>
+         <i class="fa-solid fa-code-branch text-green-700"></i>
+       </div>
+       <!-- card-3-->
+      <div class="bg-white p-5 rounded-xl flex justify-between items-center">
+        <div class="text-right">
+          <p class="text-gray-400 text-sm">إجمالي الطلاب</p>
+          <p class="text-xl text-green-700">24</p>
+        </div>
+        <i class="fa-solid fa-users text-green-700"></i>
+      </div>
+
+
+
+    </div>
+
+    <!-- Actions -->
+      <div class="flex gap-4 mb-6">
+
+        <!-- Add Button (ثابت) -->
+        <button class="bg-green-800 text-white px-6 py-2 rounded-lg flex items-center gap-2 shrink-0">
+          <i class="fa-solid fa-user-plus"></i>
+          إضافة طالب جديد
+        </button>
+
+        <!-- Search (ياخد باقي العرض) -->
+        <div class="flex-1 bg-gray-200 px-5 py-2 rounded-lg flex items-center gap-2 text-gray-500 ">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input 
+            type="text" 
+            placeholder="............البحث عن طالب بالاسم أو الرقم التعريفي"
+            class="bg-transparent outline-none w-full text-sm text-right"
+          />
+        </div>
+
+      </div>
+
+    <!-- Table -->
+   <div class="space-y-4 text-right">
+
+  <!-- Header -->
+  <div class="bg-transparent px-4 text-gray-400 text-sm flex flex-row-reverse justify-between items-center border-b pb-2">
+
+    <!-- Name -->
+    <div class="flex items-center gap-3 w-[250px]">
+      <div class="w-10"></div>
+      <span>اسم الطالب</span>
+    </div>
+
+    <!-- ID -->
+    <span class="text-center w-[120px]">ID</span>
+
+    <!-- Track -->
+    <span class="text-center w-[200px]">المسار المشترك في</span>
+
+    <!-- Actions -->
+    <div class="flex w-[150px] justify-end">
+      <span>الإجراءات</span>
+    </div>
+
+  </div>
+
+  <!-- Row 1 -->
+  <div class="bg-white p-4 rounded-xl flex flex-row-reverse justify-between items-center">
+
+    <!-- Name -->
+    <div class="flex items-center gap-3 w-[250px]">
+      <div class="w-10 h-10 bg-gray-200 rounded-full"></div>
+      <span>أحمد علي الهاشمي</span>
+    </div>
+
+    <!-- ID -->
+    <span class="text-gray-500 w-[120px] text-center">STD-40291#</span>
+
+    <!-- Track -->
+    <div class="w-[200px] text-center">
+      <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+        مسار الحفظ المكثف
+      </span>
+    </div>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-5 text-gray-500 w-[150px] justify-end">
+      <i class="fa-solid fa-ellipsis-vertical cursor-pointer hover:text-black"></i>
+      <i class="fa-solid fa-pen cursor-pointer hover:text-black"></i>
+      <i class="fa-solid fa-eye cursor-pointer hover:text-black"></i>
+    </div>
+
+  </div>
+
+  <!-- Row 2 -->
+  <div class="bg-white p-4 rounded-xl flex flex-row-reverse justify-between items-center">
+
+    <div class="flex items-center gap-3 w-[250px]">
+      <div class="w-10 h-10 bg-gray-200 rounded-full"></div>
+      <span>خالد منصور الحربي</span>
+    </div>
+
+    <span class="text-gray-500 w-[120px] text-center">STD-31822#</span>
+
+    <div class="w-[200px] text-center">
+      <span class="bg-green-200 text-green-800 px-3 py-1 rounded-full text-sm">
+        مسار التلاوة والتجويد
+      </span>
+    </div>
+
+    <div class="flex items-center gap-5 text-gray-500 w-[150px] justify-end">
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+      <i class="fa-solid fa-pen"></i>
+      <i class="fa-solid fa-eye"></i>
+    </div>
+
+  </div>
+
+  <!-- Row 3 -->
+  <div class="bg-white p-4 rounded-xl flex flex-row-reverse justify-between items-center">
+
+    <div class="flex items-center gap-3 w-[250px]">
+      <div class="w-10 h-10 bg-gray-200 rounded-full"></div>
+      <span>سعد إبراهيم الفوزان</span>
+    </div>
+
+    <span class="text-gray-500 w-[120px] text-center">STD-55120#</span>
+
+    <div class="w-[200px] text-center">
+      <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+        مسار الحفظ المكثف
+      </span>
+    </div>
+
+    <div class="flex items-center gap-5 text-gray-500 w-[150px] justify-end">
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+      <i class="fa-solid fa-pen"></i>
+      <i class="fa-solid fa-eye"></i>
+    </div>
+
+  </div>
+
+  <!-- Row 4 -->
+  <div class="bg-white p-4 rounded-xl flex flex-row-reverse justify-between items-center">
+
+    <div class="flex items-center gap-3 w-[250px]">
+      <div class="w-10 h-10 bg-gray-200 rounded-full"></div>
+      <span>محمد عيسى العمودي</span>
+    </div>
+
+    <span class="text-gray-500 w-[120px] text-center">STD-19043#</span>
+
+    <div class="w-[200px] text-center">
+      <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">
+        مسار المراجعة
+      </span>
+    </div>
+
+    <div class="flex items-center gap-5 text-gray-500 w-[150px] justify-end">
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+      <i class="fa-solid fa-pen"></i>
+      <i class="fa-solid fa-eye"></i>
+    </div>
+
+  </div>
+
+</div>
+
+    <!-- Pagination -->
+    <div class="flex justify-between items-center mt-10 text-sm text-gray-500">
+      
+      <div class="flex gap-3 items-center">
+        <span>‹</span>
+        <span>3</span>
+        <span>2</span>
+        <span class="bg-green-700 text-white px-2 rounded">1</span>
+        <span>›</span>
+      </div>
+
+
+      <div>عرض 4 من أصل 24 طالب</div>
+
+
+    </div>
+
+  </main>
+
+  <!-- Sidebar -->
+  <aside class="w-[270px] bg-white border-l px-6 py-6 flex flex-col justify-between">
+
+    <div>
+
+      <!-- Logo -->
+      <div class="flex items-center  justify-end ">
+        <span class="text-green-700 text-lg">مشكاة</span>
+      </div>
+      <div class="flex items-center mb-10 justify-end ">
+        <span class="text-gray-600 text-xs">حساب المعلم</span>
+      </div>
+
+      <!-- Menu -->
+      <nav class="space-y-5 text-right">
+
+         <div>
+          <a href="index.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الفورم
+           <i class="fa-solid fa-shapes"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="sessions.html" class=" text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           الحلقات
+           <i class="fa-solid fa-users"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="students.html" class=" text-green-700 bg-green-50 px-3 py-2 rounded-lg cursor-pointer">
+           الطلاب
+           <i class="fa-solid fa-user"></i>
+         </a>
+        </div>
+
+        <div>
+          <a href="evaluation.html"  class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقييم والمتابعة
+           <i class="fa-solid fa-chart-simple"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="reports.html"  class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           التقارير
+           <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="library.html" class="text-gray-600 hover:text-green-700 hover:bg-gray-100 px-3 py-2 rounded-lg cursor-pointer transition">
+           المكتبة القرآنية
+           <i class="fa-solid fa-book-open"></i>
+          </a>
+        </div>
+
+      </nav>
+
+    </div>
+
+    <!-- Logout -->
+    <div class="flex items-center justify-end gap-2 text-gray-500 cursor-pointer hover:text-red-500 transition">
+     <span>تسجيل خروج</span>
+     <i class="fa-solid fa-right-from-bracket"></i>
+    </div>
+
+  </aside>
+
+</div>
+
+</body>
+</html>
